@@ -1,9 +1,7 @@
 **Tyler**
 ===============
 ## Education
-- BSc Computer Science @ Keele university
-## Current projects
-* 🏠 **[RateMyAccom](https://ratemyaccom.cc)** - Currently serving as **CTO**, preparing the site for launch
+- BSc Computer Science @ Keele university (1st, 2028)
 ### Hockey
 * Field hockey player (2018-present)
 * Field hockey coach (2022-25)
